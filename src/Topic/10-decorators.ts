@@ -1,0 +1,12 @@
+export class SuperClass{
+    public myProperty: string= 'asdasd';
+
+    print(){
+        console.log('Hola mundo')
+    }
+}
+
+console.log(SuperClass);
+
+const myClass = new SuperClass();
+console.log(myClass)
